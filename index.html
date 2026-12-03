@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f6">
+  <title>С днём рождения! 🎂</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://www.youtube.com/iframe_api" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="confetti-container" id="confetti"></div>
+
+  <header class="topbar">
+    <div class="logo">🎀 С праздником!</div>
+    <a href="#greeting" class="nav-link">Поздравления</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="balloon balloon-one">🎈</div>
+      <div class="balloon balloon-two">🎈</div>
+      <div class="balloon balloon-three">🎈</div>
+      <div class="hero-content">
+        <span class="small-label">✨ ОСОБЕННЫЙ ДЕНЬ ✨</span>
+        <h1>С днём<br><span>рождения!</span></h1>
+        <p>Сегодня день, наполненный улыбками, любовью и самыми прекрасными моментами!</p>
+        <a href="#greeting" class="main-button">Открыть поздравление 💗</a>
+      </div>
+    </section>
+
+    <section class="section music-section" id="music">
+      <span class="small-label">МУЗЫКА ДЛЯ НАСТРОЕНИЯ</span>
+      <h2>Включите музыку 🎵</h2>
+      <div class="music-card">
+        <div class="music-icon">🎶</div>
+        <h3>Музыка праздника</h3>
+        <p>Нажмите на кнопку, чтобы включить композицию</p>
+        <button id="playButton" class="music-button" type="button">▶ Включить музыку</button>
+        <div class="youtube-player"><div id="youtubePlayer"></div></div>
+        <div class="volume-control">
+          <span>🔈</span>
+          <input type="range" id="volume" min="0" max="100" value="40" aria-label="Громкость">
+          <span>🔊</span><span id="volumeValue">40%</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section greeting" id="greeting">
+      <span class="small-label">ОТ ВСЕЙ ДУШИ</span>
+      <h2>Несколько важных слов 💌</h2>
+      <div class="tabs">
+        <button class="tab active" data-tab="love-message" type="button">💗 За что мы вас любим</button>
+        <button class="tab" data-tab="parents-message" type="button">💌 Сообщение от родителей</button>
+      </div>
+
+      <div class="tab-content active" id="love-message">
+        <div class="letter-card">
+          <div class="letter-icon">🌷</div>
+          <h3>Вы лучшая сестра на свете!</h3>
+          <p>Таких, как вы, — один на восемь миллиардов!
+
+С детства я на вас смотрю и восхищаюсь вами и вашими достижениями!
+
+С самого детства вы вдохновляли всех младших своим упорным трудом и сдержанностью.
+
+Мало кто замечал, но когда наши братики и сестрёнки оставались без внимания, вы всегда приходили и играли с ними, чтобы им не было скучно.
+
+Мы вас по-настоящему ценим за это!</p>
+          <div class="letter-heart">💗</div>
+        </div>
+      </div>
+
+      <div class="tab-content" id="parents-message">
+        <div class="letter-card parents-card">
+          <div class="letter-icon">👨‍👩‍👧</div>
+          <h3>От самых родных</h3>
+          <p>Менин алтынным, менин кымбаттуу кызым! Бүгүн сенин жашооңдогу эң кооз жана кубанычтуу күндөрдүн бири — туулган күнүң менен чын жүрөктөн куттуктайм. Сен бул дүйнөгө келген күн биз үчүн эң чоң бакыттын жана үмүттүн башаты болгон.
+
+Сен биздин үйүбүздүн күнүсүң, сенин күлкүң бизге дем берип, ар бир кубанычыбызды жарык кылат.
+
+Сага дүйнөдөгү эң аруу тилектерди каалайм. Кадамдарың дайыма ишенимдүү болуп, алдыга койгон максаттарыңа оңой жет. Жашооң гүлдөргө толгон жазгы бакандай кооз, асманың дайыма ачык болсун. Ар бир таңың жаңы үмүттөр менен атып, ар бир кечиң бейпилдик жана канааттануу менен аяктасын.
+
+Сенин акылдуулугуң, сулуулугуң жана асыл сапаттарың бизди ар дайым сыймыктандырат. Ден соолугуң чың болуп, жаныңда ар дайым ишенимдүү досторуң жана сени сүйгөн жакындарың болсун. Тагдырыңдын жолу ак, келечегиң кең болсун. Туулган күнүң менен, менин кичинекей периштем!</p>
+          <div class="letter-heart">❤️</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="moments">
+      <span class="small-label">НАШИ ВОСПОМИНАНИЯ</span>
+      <h2>Моменты из жизни 📸</h2>
+      <p class="section-description">Небольшой фотоальбом из важных и тёплых моментов</p>
+      <div class="photo-grid" id="photoGrid"></div>
+      <div class="gallery-controls">
+        <button id="prevPhotos" class="gallery-button" type="button" disabled>← Назад</button>
+        <span id="pageIndicator">1 / 4</span>
+        <button id="nextPhotos" class="gallery-button" type="button">Следующие фотографии →</button>
+      </div>
+    </section>
+
+    <section class="envelope-section">
+      <span class="small-label">И ЕЩЁ ОДИН СЮРПРИЗ</span>
+      <h2>У нас есть кое-что для вас...</h2>
+      <button class="envelope-button" id="openEnvelope" type="button" aria-label="Открыть конверт">💌</button>
+      <p>Нажмите на конверт</p>
+    </section>
+  </main>
+
+  <footer>
+    Сделано с любовью ❤️
+    <p>Особенный сайт для особенного человека</p>
+  </footer>
+
+  <div class="modal" id="qrModal">
+    <div class="modal-content">
+      <button class="close-modal" id="closeModal" type="button" aria-label="Закрыть">✕</button>
+      <div class="modal-envelope">💌</div>
+      <h2>Ещё один сюрприз!</h2>
+      <p>Отсканируйте QR-код телефоном — он откроет особенное видеопоздравление.</p>
+     <img src="images/qr.png" alt="QR-код" class="qr-caption">
+      <p class="qr-caption">С любовью ❤️</p>
+    </div>
+  </div>
+</body>
+</html>
